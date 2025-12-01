@@ -1,0 +1,20 @@
+gcp:
+  use_vertex: false          # set true when Vertex AI is ready
+  project_id: "concrete-area-323417"
+  region: "us-central1"
+  model: "gemini-1.5-flash"
+  credentials_json: "C:/Users/DELL/Downloads/FraudAnalyticsStudio/concrete-area-323417-0cd9905891c1.json"
+
+  temperature: 0.4
+  top_k: 40
+  top_p: 0.95
+  max_output_tokens: 1024
+
+paths:
+  artifacts_dir: "artifacts"
+  training_csv: "artifacts/training_data.csv"
+  instructions_txt: "artifacts/instructions.txt"
+
+  faiss_dir: "artifacts/faiss"
+  index_path: "artifacts/faiss/main.index"
+  meta_path: "artifacts/faiss/main_meta.pkl"

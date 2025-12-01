@@ -1,0 +1,22 @@
+Business Application Header: pacs.008	
+From BIC / Clearing System: RTGS	
+To BIC / Clearing System: XAHC69LU	
+Business Message Identifier: a5bd7367-d110-4fd0-9c63-fd5ae3a4e469	
+Business Service: bulk.payment	
+Message Identification: 83dd4cdf-75d1-49ff-8d3b-b5fce51b7483	
+Instruction Identification: INS-e355aa87	
+End to End Identification: E2E-7e8293c7-e47f-4d11-9731-f7c3064bd45e	
+Transaction Identification: TXN-18aac9cd-b1d	
+UETR: a1d14ce1-8be6-48a3-bdb0-3c8c9fbad01d	
+Clearing System Reference: CSR-2a0e9949-7	
+Amount: 303860.44	
+Currency: AED	
+Payer Name: Zenith LLC	
+Payee Name: Puri Exports	
+Payer Country: JP	
+Payee Country: AU	
+Timestamp: 6/26/2024 18:57
+
+
+Please calculate the risk score?
+																

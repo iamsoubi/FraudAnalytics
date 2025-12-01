@@ -1,0 +1,4 @@
+transaction_id,account_id,merchant_id,amount,timestamp,label
+t1,a1,m1,100,2025-11-01T10:00:00,0
+t2,a2,m2,5000,2025-11-02T02:30:00,1
+t3,a3,m3,200,2025-11-02T15:45:00,0
